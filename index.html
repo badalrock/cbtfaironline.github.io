@@ -1,100 +1,162 @@
 
-
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CBTFAIRONLINE - Online Games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBTFAIRONLINE | Cricket & Games</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#101827;color:white}
-header{background:#07111f;padding:18px;text-align:center;border-bottom:2px solid #00e5a0}
-header h1{color:#00e5a0;margin:0;font-size:27px}
-nav{display:flex;justify-content:center;gap:18px;padding:15px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-weight:bold}
-.hero{text-align:center;padding:55px 15px;background:linear-gradient(135deg,#073b48,#18265c)}
-.hero h2{font-size:30px;color:#00ffc3}
-.hero p{font-size:16px}
-.btn{display:inline-block;background:#00c98b;color:#06151a;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin:8px;border:0;cursor:pointer}
-section{padding:25px 15px}
-h2{text-align:center;color:#00e5a0}
-.games{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;max-width:750px;margin:auto}
-.game{background:#202e42;padding:25px 10px;text-align:center;border-radius:12px;border:1px solid #34465e}
-.game span{font-size:35px}
-.game h3{margin-bottom:5px}
-.login{max-width:400px;margin:20px auto;background:#202e42;padding:20px;border-radius:12px}
-input{width:100%;padding:13px;margin:8px 0;border:0;border-radius:7px}
+body{margin:0;background:#080f1b;color:#fff;font-family:Arial,sans-serif}
+header{background:#101b2c;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:2px solid #a8e600}
+.logo{font-size:25px;font-weight:bold;color:#b6ed20}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#b6ed20}
+.hero{padding:65px 20px;text-align:center;background:linear-gradient(120deg,#102d39,#182b50)}
+.hero h1{font-size:36px;color:#c0ef25}
+.hero p{color:#d1d8df;font-size:16px}
+.btn{display:inline-block;background:#b5e921;color:#101820;padding:13px 23px;border-radius:5px;text-decoration:none;font-weight:bold;margin:8px}
+.container{max-width:1100px;margin:auto;padding:30px 16px}
+.heading{color:#c0eb28;border-left:4px solid #b6e923;padding-left:12px;margin-bottom:22px}
+.matches{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#142238;border:1px solid #263b50;border-radius:9px;padding:20px}
+.card h3{margin-top:0}
+.teams{display:flex;justify-content:space-around;text-align:center;align-items:center;margin:20px 0}
+.team{font-size:16px;font-weight:bold}
+.team span{display:block;font-size:28px;margin-bottom:8px}
+.status{color:#b9e92a;font-size:12px}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.news .card{min-height:130px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}
+.game{background:#15253b;border-radius:9px;text-align:center;padding:24px 8px;border-bottom:3px solid #b5e921}
+.game span{font-size:34px}
+.game h3{font-size:15px}
+.schedule{border-bottom:1px solid #34445b;padding:15px 5px}
+.schedule b{color:#b9e921}
+.login{max-width:400px;margin:auto;background:#142238;padding:22px;border-radius:10px}
+input{width:100%;padding:13px;margin:8px 0;border:1px solid #354963;border-radius:5px;background:#f5f5f5}
+button{border:0;cursor:pointer}
 .login button{width:100%}
-footer{text-align:center;padding:25px;background:#07111f;color:#ddd}
-.whatsapp{position:fixed;right:15px;bottom:18px;background:#20c968;color:white;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold}
+footer{background:#101b2c;padding:30px 15px;text-align:center;color:#b9c2ce;margin-top:30px}
+.whatsapp{position:fixed;bottom:18px;right:15px;background:#19c968;color:white;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold}
+@media(max-width:600px){
+header{justify-content:center;gap:15px}
+nav{justify-content:center;gap:13px}
+.hero h1{font-size:27px}
+.hero{padding:45px 12px}
+}
 </style>
 </head>
 <body>
 
 <header>
-<h1>CBTFAIRONLINE</h1>
-<p>YOUR ONLINE GAMING WORLD</p>
+<div class="logo">CBTFAIRONLINE</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#cricket">CRICKET</a>
+<a href="#news">NEWS</a>
+<a href="#games">GAMES</a>
+<a href="#login">LOGIN</a>
+<a href="#contact">CONTACT</a>
+</nav>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#games">Games</a>
-<a href="#login">Login</a>
-<a href="#register">Register</a>
-<a href="#contact">Contact</a>
-</nav>
+<section class="hero" id="home">
+<h1>WELCOME TO CBTFAIRONLINE</h1>
+<p>YOUR WORLD OF CRICKET & ONLINE GAMES</p>
+<p>Cricket updates, sports news and exciting games – all in one place.</p>
+<a href="#cricket" class="btn">EXPLORE CRICKET</a>
+<a href="#games" class="btn">EXPLORE GAMES</a>
+</section>
 
-<div class="hero" id="home">
-<h2>WELCOME TO CBTFAIRONLINE</h2>
-<p>आपकी गेमिंग की दुनिया में आपका स्वागत है!</p>
-<p>Explore exciting games and have fun.</p>
-<a href="#games" class="btn">Explore Games</a>
+<main class="container" id="cricket">
+<h2 class="heading">🏏 CRICKET MATCH CENTRE</h2>
+<div class="matches">
+<div class="card">
+<span class="status">MATCH INFORMATION</span>
+<div class="teams">
+<div class="team"><span>🇮🇳</span>INDIA</div>
+<strong>VS</strong>
+<div class="team"><span>🇦🇺</span>AUSTRALIA</div>
 </div>
+<p>International Cricket</p>
+</div>
+<div class="card">
+<span class="status">MATCH INFORMATION</span>
+<div class="teams">
+<div class="team"><span>🏏</span>TEAM A</div>
+<strong>VS</strong>
+<div class="team"><span>🏏</span>TEAM B</div>
+</div>
+<p>Cricket Match Updates</p>
+</div>
+</div>
+<p style="color:#aeb9c9;font-size:12px">Sample display only. Live scores and fixtures are not connected.</p>
+</main>
 
-<section id="games">
-<h2>🏆 OUR GAMES</h2>
+<section class="container" id="news">
+<h2 class="heading">📰 LATEST SPORTS NEWS</h2>
+<div class="news">
+<div class="card"><h3>🏏 Cricket News</h3><p>Latest cricket stories and updates.</p></div>
+<div class="card"><h3>🌍 Sports Updates</h3><p>Sports world की नई जानकारियाँ।</p></div>
+<div class="card"><h3>🏆 Tournament News</h3><p>टूर्नामेंट और खिलाड़ियों की खबरें।</p></div>
+</div>
+</section>
+
+<section class="container">
+<h2 class="heading">📅 MATCH SCHEDULE</h2>
+<div class="card">
+<div class="schedule"><b>CRICKET</b> – Upcoming Match Information</div>
+<div class="schedule"><b>FOOTBALL</b> – Upcoming Match Information</div>
+<div class="schedule"><b>SPORTS</b> – Tournament Updates</div>
+</div>
+</section>
+
+<section class="container" id="games">
+<h2 class="heading">🎮 ALL GAMES</h2>
 <div class="games">
-<div class="game"><span>🏏</span><h3>Cricket</h3><p>Cricket Games</p></div>
-<div class="game"><span>⚽</span><h3>Football</h3><p>Football Games</p></div>
-<div class="game"><span>🎮</span><h3>Arcade</h3><p>Arcade Games</p></div>
-<div class="game"><span>🏎️</span><h3>Racing</h3><p>Racing Games</p></div>
-<div class="game"><span>🧩</span><h3>Puzzle</h3><p>Puzzle Games</p></div>
-<div class="game"><span>🎯</span><h3>Other Games</h3><p>More Games</p></div>
+<div class="game"><span>🏏</span><h3>Cricket</h3></div>
+<div class="game"><span>⚽</span><h3>Football</h3></div>
+<div class="game"><span>🏎️</span><h3>Racing</h3></div>
+<div class="game"><span>🎯</span><h3>Arcade</h3></div>
+<div class="game"><span>🧩</span><h3>Puzzle</h3></div>
+<div class="game"><span>🎮</span><h3>More Games</h3></div>
 </div>
 </section>
 
-<section id="login">
-<h2>LOGIN</h2>
+<section class="container" id="login">
+<h2 class="heading">MEMBER LOGIN</h2>
 <div class="login">
-<input type="text" placeholder="Enter Username">
-<input type="password" placeholder="Enter Password">
-<button class="btn" onclick="alert('Demo login only. Account system is not connected.')">Login</button>
+<input type="text" placeholder="Username">
+<input type="password" placeholder="Password">
+<button class="btn" onclick="alert('Demo only. Login service is not connected.')">LOGIN</button>
 </div>
 </section>
 
-<section id="register">
-<h2>REGISTER</h2>
+<section class="container" id="register">
+<h2 class="heading">CREATE ACCOUNT</h2>
 <div class="login">
-<input type="text" placeholder="Your Name">
+<input type="text" placeholder="Full Name">
 <input type="tel" placeholder="Mobile Number">
 <input type="password" placeholder="Create Password">
-<button class="btn" onclick="alert('Demo registration only. Account system is not connected.')">Register</button>
+<button class="btn" onclick="alert('Demo only. Registration service is not connected.')">REGISTER</button>
 </div>
 </section>
 
-<section id="contact">
-<h2>CONTACT US</h2>
-<p style="text-align:center">For help and information, contact us on WhatsApp.</p>
-<p style="text-align:center">WhatsApp: 7570002927</p>
-<div style="text-align:center">
-<a class="btn" href="https://wa.me/917570002927">Chat on WhatsApp</a>
+<section class="container" id="contact">
+<h2 class="heading">CONTACT CBTFAIRONLINE</h2>
+<div class="card" style="text-align:center">
+<p>For website support and general enquiries</p>
+<p>WhatsApp: 7570002927</p>
+<a class="btn" href="https://wa.me/917570002927">CHAT ON WHATSAPP</a>
 </div>
 </section>
 
 <footer>
-<p>© 2026 CBTFAIRONLINE</p>
-<p>All Rights Reserved</p>
+<h3 style="color:#b9e921">CBTFAIRONLINE</h3>
+<p>Cricket • Sports • Games</p>
+<p>© 2026 CBTFAIRONLINE. All Rights Reserved.</p>
 </footer>
 
 <a class="whatsapp" href="https://wa.me/917570002927">WhatsApp</a>
